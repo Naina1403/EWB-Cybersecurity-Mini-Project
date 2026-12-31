@@ -71,6 +71,13 @@ All active scanning was restricted to the authorised, isolated Metasploitable 2 
 - Vulnerability analysis
 - Security recommendations
 
+## Project Evidence
+
+The practical screenshots captured during the cybersecurity assessment are available below:
+
+[View Project Screenshots](Report/Screenshots/)
+
+
   ## Project Report
 
 [View Cybersecurity Mini Project Report](EWB_Sowmiya_MiniProject.pdf)
