@@ -73,7 +73,7 @@ All active scanning was restricted to the authorised, isolated Metasploitable 2 
 
   ## Project Report
 
-[View Cybersecurity Mini Project Report](Report/EWB_Sowmiya_MiniProject.pdf)
+[View Cybersecurity Mini Project Report](EWB_Sowmiya_MiniProject.pdf)
 
 ## Project Status
 Completed – December 2026.
