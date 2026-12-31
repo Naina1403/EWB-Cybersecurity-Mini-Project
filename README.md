@@ -26,7 +26,7 @@ The assessment covers passive reconnaissance, host discovery, port scanning, ser
 - Oracle VirtualBox
 - Nmap
 - WHOIS
-- DIG / NSLookup
+- dig / nslookup
 - WhatWeb
 - Nikto
 - SearchSploit
@@ -64,12 +64,16 @@ These findings represent observed exposures and potential risks. No exploitation
 All active scanning was restricted to the authorised, isolated Metasploitable 2 lab environment. No unauthorised systems were tested. No exploitation or password brute forcing was performed.
 
 ## Project Deliverables
-- Security Assessment Report (PDF)
-- Practical screenshots
-- Nmap scan results
+- Completed Security Assessment Report (PDF)
+- Practical screenshots included in the report
+- Nmap scanning results
+- Service and version detection results
 - Vulnerability analysis
 - Security recommendations
-- Project presentation
+
+  ## Project Report
+
+[View Cybersecurity Mini Project Report](Report/EWB_Sowmiya_MiniProject.pdf)
 
 ## Project Status
 Completed – December 2026.
